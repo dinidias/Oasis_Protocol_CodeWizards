@@ -1,2 +1,2 @@
-builduthon challenge
+Buildathon challenge
 Code Wizards
